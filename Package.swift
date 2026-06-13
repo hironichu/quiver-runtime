@@ -12,7 +12,7 @@ func nioDependencies() -> [Package.Dependency] {
         ]
     } else {
         return [
-            .package(url: "https://github.com/apple/swift-nio.git", from: "2.83.0"),
+            .package(url: "https://github.com/apple/swift-nio.git", from: "2.101.0"),
         ]
     }
 }
